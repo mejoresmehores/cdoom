@@ -1,4 +1,3 @@
-  * All games now have shiny new icons!
   * The -display parameter was added to specify the display number on which to show the screen (thanks Robin Emeršič).
 
 ### Build systems
