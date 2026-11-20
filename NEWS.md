@@ -1,4 +1,3 @@
-  * The -display parameter was added to specify the display number on which to show the screen (thanks Robin Emeršič).
 
 ### Build systems
   * SDL2_mixer and SDL2_net can now be optionally disabled to increase
