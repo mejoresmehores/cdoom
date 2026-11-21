@@ -1,4 +1,3 @@
-### Build systems
   * SDL2_mixer and SDL2_net can now be optionally disabled to increase
     portability to systems that might not support audio or networking
     (thanks turol).
