@@ -1,4 +1,3 @@
-    portability to systems that might not support audio or networking
     (thanks turol).
   * Travis CI was replaced with GitHub Actions (thanks Michael Francis).
   * mingw CI was added for automatic Windows-building (thanks turol).
