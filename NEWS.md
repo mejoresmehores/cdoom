@@ -1,4 +1,3 @@
-    (thanks turol).
   * Travis CI was replaced with GitHub Actions (thanks Michael Francis).
   * mingw CI was added for automatic Windows-building (thanks turol).
   * A cpp-linter CI was added to improve the quality and formatting of code
