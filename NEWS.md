@@ -1,4 +1,3 @@
-  * mingw CI was added for automatic Windows-building (thanks turol).
   * A cpp-linter CI was added to improve the quality and formatting of code
     (thanks turol).
   * The `--disable-zpool` autoconf argument for disabling memory pooling was
